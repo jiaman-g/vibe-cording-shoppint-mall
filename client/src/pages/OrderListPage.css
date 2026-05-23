@@ -1,0 +1,268 @@
+.order-history-page {
+  min-height: 100dvh;
+  background: #f5f5f5;
+  color: #111;
+}
+
+.order-history-main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1rem 1rem 2.5rem;
+}
+
+.order-history-top {
+  margin-bottom: 1rem;
+}
+
+.order-history-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111;
+  cursor: pointer;
+}
+
+.order-history-filters {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+  margin-bottom: 1.25rem;
+  scrollbar-width: none;
+}
+
+.order-history-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.order-history-filter {
+  flex-shrink: 0;
+  padding: 0.5rem 0.85rem;
+  border: none;
+  border-radius: 999px;
+  background: #e5e5e5;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #525252;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.order-history-filter--active {
+  background: #111;
+  color: #fff;
+}
+
+.order-history-muted {
+  margin: 0;
+  text-align: center;
+  color: #737373;
+  font-size: 0.875rem;
+}
+
+.order-history-error {
+  margin: 0;
+  padding: 0.75rem;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  background: #fef2f2;
+  font-size: 0.8125rem;
+}
+
+.order-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.order-history-card {
+  padding: 1.25rem;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+}
+
+.order-history-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.order-history-order-no {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.order-history-date {
+  margin: 0.35rem 0 0;
+  font-size: 0.8125rem;
+  color: #737373;
+}
+
+.order-history-badge {
+  flex-shrink: 0;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.order-history-badge--confirmed,
+.order-history-badge--shipping_start {
+  background: #fef3c7;
+  color: #c2410c;
+}
+
+.order-history-badge--preparing {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.order-history-badge--shipped {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.order-history-badge--delivered {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.order-history-badge--cancelled {
+  background: #f5f5f5;
+  color: #737373;
+}
+
+.order-history-product {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.order-history-thumb {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  object-fit: cover;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+.order-history-product-body {
+  min-width: 0;
+}
+
+.order-history-product-name {
+  margin: 0 0 0.35rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.order-history-product-meta {
+  margin: 0 0 0.2rem;
+  font-size: 0.8125rem;
+  color: #737373;
+}
+
+.order-history-product-price {
+  margin: 0.35rem 0 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.order-history-more {
+  margin: -0.5rem 0 0.75rem;
+  font-size: 0.8125rem;
+  color: #737373;
+}
+
+.order-history-delivery {
+  margin-bottom: 1rem;
+  padding: 0.85rem 1rem;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.order-history-eta {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.order-history-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.order-history-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.order-history-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #111;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.order-history-action:hover {
+  background: #fafafa;
+}
+
+.order-history-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.order-history-tax {
+  font-size: 0.75rem;
+  color: #a3a3a3;
+}
+
+.order-history-total strong {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #c2410c;
+}
+
+@media (min-width: 520px) {
+  .order-history-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .order-history-total {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.15rem;
+  }
+}

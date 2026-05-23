@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build
+client/dist/
+client/dist-ssr/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Tooling cache
+client/node_modules/.vite/
+client/node_modules/.tmp/
+*.tsbuildinfo
